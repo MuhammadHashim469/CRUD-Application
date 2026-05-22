@@ -1,0 +1,6 @@
+Ai-Powered Code Reviewer
+Bank Transition System
+node_modules
+.env
+client/node_modules
+server/node_modules
